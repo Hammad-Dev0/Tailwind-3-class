@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- cdn tailwind css -->
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="p-10 space-y-6">
+    <header>
+
+    </header>
+    <main>
+
+  <!-- Normal Numbers -->
+  <div>
+    <h2 class="font-bold text-lg">normal-nums:</h2>
+    <p class="normal-nums text-xl">123456 1st 2nd 3rd 0</p>
+  </div>
+
+  <!-- Ordinal Numbers -->
+  <div>
+    <h2 class="font-bold text-lg">ordinal-nums:</h2>
+    <p class="ordinal-nums text-xl">1st 2nd 3rd</p>
+  </div>
+
+  <!-- Slashed Zero -->
+  <div>
+    <h2 class="font-bold text-lg">slashed-zero:</h2>
+    <p class="slashed-zero text-xl">0 1 2 3</p>
+  </div>
+
+  <!-- Lining Numbers -->
+  <div>
+    <h2 class="font-bold text-lg">lining-nums:</h2>
+    <p class="lining-nums text-xl">1234567890</p>
+  </div>
+
+  <!-- Oldstyle Numbers -->
+  <div>
+    <h2 class="font-bold text-lg">oldstyle-nums:</h2>
+    <p class="oldstyle-nums text-xl">1234567890</p>
+  </div>
+
+  <!-- Proportional Numbers -->
+  <div>
+    <h2 class="font-bold text-lg">proportional-nums:</h2>
+    <p class="proportional-nums text-xl">1234567890</p>
+  </div>
+
+  <!-- Tabular Numbers -->
+  <div>
+    <h2 class="font-bold text-lg">tabular-nums:</h2>
+    <p class="tabular-nums text-xl">1234567890</p>
+</div>
+
+<!-- letter spacing -->
+<h2 class="font-bold text-lg">letter-spacing:</h2>
+
+<p class="tracking-tighter">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Laborum, totam?</p>
+<p class="tracking-tight">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Laborum, totam?</p>
+<p class="tracking-normal">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Laborum, totam?</p>
+<p class="tracking-wide">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Laborum, totam?</p>
+<p class="tracking-wider">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Laborum, totam?</p>
+<p class="tracking-widest">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Laborum, totam?</p>
+<p class="tracking-[4px]">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Laborum, totam?</p>
+
+<!-- line clamp -->
+<h2 class="font-bold text-lg">line-clamp:</h2>
+
+  <p class="line-clamp-1 bg-gray-100 p-3">
+    This is a long text that will only show one line, and the rest will be hidden with an ellipsis.
+  </p>
+
+  <p class="line-clamp-2 bg-yellow-100 p-3">
+    This is a long text that will only show two lines before adding an ellipsis. Perfect for product cards or blog excerpts.
+  </p>
+
+  <p class="line-clamp-3 bg-green-100 p-3">
+    This text is clamped to three lines. Any text beyond three lines will not be visible and will display an ellipsis at the end. Lorem ipsum dolor sit amet consectetur adipisicing elit. Odio quasi dignissimos impedit quibusdam quidem cupiditate magni ad sint, quia dolor porro assumenda voluptates numquam dolorem ullam sit recusandae officia ipsum.
+  </p>
+ 
+
+
+
+
+   <p class="leading-none bg-gray-100 p-2">
+    Leading None - This text has almost no line height.
+    Next line is very close.
+  </p>
+
+  <p class="leading-tight bg-gray-100 p-2">
+    Leading Tight - Text lines are close but readable.
+    Good for compact UI.
+  </p>
+
+  <p class="leading-snug bg-gray-100 p-2">
+    Leading Snug - Slightly tight spacing.
+    Looks neat and modern.
+  </p>
+
+  <p class="leading-normal bg-gray-100 p-2">
+    Leading Normal - Default comfortable line height.
+    Good for paragraphs.
+  </p>
+
+  <p class="leading-relaxed bg-gray-100 p-2">
+    Leading Relaxed - More breathing space between lines.
+    Better for large paragraphs.
+  </p>
+
+  <p class="leading-loose bg-gray-100 p-2">
+    Leading Loose - Very wide space between lines.
+    Good for headings or artistic text.
+  </p>
+
+
+  <ul class="list-disc list-outside bg-gray-100 mt-12 p-3">
+    <h3 class="font-bold">list-outside (Default)</h3>
+    <li>This bullet is outside.</li>
+    <li>Text starts after bullet space.</li>
+  </ul>
+
+  <ul class="list-disc list-inside bg-gray-100 p-3">
+    <h3 class="font-bold">list-inside</h3>
+    <li>This bullet is inside the text block.</li>
+    <li>Text aligns under itself.</li>
+  </ul>
+
+
+
+  <ul class="list-disc pl-6">
+    <h3 class="font-bold">list-disc</h3>
+    <li>Apple</li>
+    <li>Banana</li>
+    <li>Cherry</li>
+  </ul>
+
+  <ul class="list-circle pl-6">
+    <h3 class="font-bold">list-circle</h3>
+    <li>Dog</li>
+    <li>Cat</li>
+    <li>Rabbit</li>
+  </ul>
+
+  <ul class="list-square pl-6">
+    <h3 class="font-bold">list-square</h3>
+    <li>Red</li>
+    <li>Green</li>
+    <li>Blue</li>
+  </ul>
+
+  <ul class="list-none pl-6">
+    <h3 class="font-bold">list-none</h3>
+    <li>Item One</li>
+    <li>Item Two</li>
+    <li>Item Three</li>
+  </ul>
+
+  <ol class="list-decimal pl-6">
+    <h3 class="font-bold">list-decimal</h3>
+    <li>Step 1</li>
+    <li>Step 2</li>
+    <li>Step 3</li>
+  </ol>
+
+
+  <h1 class="font-bold  ml-12 pt-12">text-align</h1>
+  <p class="text-left bg-gray-100 p-2">Text Left - aligned to the left.</p>
+  
+  <p class="text-center bg-gray-100 p-2">Text Center - aligned to the center.</p>
+  
+  <p class="text-right bg-gray-100 p-2">Text Right - aligned to the right.</p>
+  
+  <p class="text-justify bg-gray-100 p-2">
+    Text Justify - this text is stretched so that each line has equal width, except the last line.
+</p>
+
+<p class="text-start bg-gray-100 p-2">Text Start - aligns according to text direction (LTR/RTL).</p>
+
+<p class="text-end bg-gray-100 p-2">Text End - aligns according to text direction (LTR/RTL).</p>
+<h1 class="font-bold ml-12 pt-12">color</h1>
+
+<p class="text-blue-100">Very light blue</p>
+<p class="text-blue-500">Normal blue</p>
+<p class="text-blue-900">Very dark blue</p>
+<p class="text-red-500">Red Text</p>
+  <p class="text-blue-700">Blue Text</p>
+  <p class="text-green-400">Green Text</p>
+
+  <div class="bg-yellow-200 p-4">Yellow Background</div>
+  <div class="bg-purple-500 p-4 text-white">Purple Background</div>
+
+  <div class="border-4 border-pink-400 p-4">Pink Border</div>
+
+  <h1 class="font-bold mt-12 ml-12">text-decoration</h1>
+  <p class="underline text-blue-600">This text has an underline.</p>
+
+  <p class="line-through text-red-600">This text has a line-through.</p>
+
+  <p class="no-underline text-green-600">This text has no underline.</p>
+
+  <p class="overline text-purple-600">This text has an overline.</p>
+
+
+  <h1 class="font-bold text-2xl mt-12 ml-12">text decoration color:</h1>
+  <p class="underline decoration-red-500">Red underline</p>
+
+  <p class="line-through decoration-blue-600">Blue line-through</p>
+
+  <p class="overline decoration-green-400">Green overline</p>
+
+  <p class="underline decoration-pink-500 decoration-4">Thick pink underline</p>
+
+  <p class="underline decoration-yellow-500 decoration-dashed">Dashed yellow underline</p>
+
+  <p class="underline decoration-purple-600 decoration-dotted">Dotted purple underline</p>
+
+  <h1 class="font-bold text-xl mt-12 ml-12 ">text decoration style:</h1>
+  <p class="underline decoration-solid decoration-blue-500">Solid underline</p>
+
+  <p class="underline decoration-dotted decoration-red-500">Dotted underline</p>
+
+  <p class="underline decoration-dashed decoration-green-500">Dashed underline</p>
+
+  <p class="underline decoration-wavy decoration-purple-500">Wavy underline</p>
+
+  <p class="underline decoration-double decoration-yellow-500">Double underline</p>
+
+  <p class="line-through decoration-pink-500 decoration-dotted">Dotted line-through</p>
+
+  <p class="overline decoration-indigo-500 decoration-wavy">Wavy overline</p>
+
+
+
+  <h1 class="mt-12 ml-12 font-bold text-xl">text decoration thickness:</h1>
+  <p class="underline decoration-red-500 decoration-1">1px underline</p>
+  <p class="underline decoration-blue-500 decoration-2">2px underline</p>
+  <p class="underline decoration-green-500 decoration-4">4px underline</p>
+  <p class="underline decoration-purple-500 decoration-8">8px underline</p>
+  <p class="underline decoration-pink-500 decoration-[6px]">Custom 6px underline</p>
+
+  <p class="line-through decoration-yellow-500 decoration-4">Thick line-through</p>
+  <p class="overline decoration-indigo-500 decoration-2">Overline 2px</p>
+
+
+
+  <h1 class="mt-12 ml-12 font-bold text-2xl ">text-underline offset</h1>
+  <p class="underline underline-offset-0 decoration-red-500">Offset 0px</p>
+  <p class="underline underline-offset-1 decoration-blue-500">Offset 1px</p>
+  <p class="underline underline-offset-2 decoration-green-500">Offset 2px</p>
+  <p class="underline underline-offset-4 decoration-purple-500">Offset 4px</p>
+  <p class="underline underline-offset-8 decoration-pink-500">Offset 8px</p>
+  <p class="underline underline-offset-[6px] decoration-yellow-500">Custom 6px offset</p>
+
+  <h1 class="mt-12 ml-12 font-bold">text-transform:</h1>
+  <div class="p-4 space-y-2">
+    <p class="uppercase">this text will be uppercase</p>
+    <p class="lowercase">THIS TEXT WILL BE LOWERCASE</p>
+    <p class="capitalize">this text will be capitalized</p>
+    <p class="normal-case">This Text Is Normal Case</p>
+  </div>
+  
+  <h1 class="mt-12 ml-12 font-bold">overflow:</h1>
+
+  <div class="w-48 border p-2 truncate">
+  This is a very long text that will not fit inside the box
+</div>
+
+<div class="w-48 border p-2 overflow-clip mt-5">
+  This is a very long text that will not fit inside the box
+</div>
+
+<div class="w-68 border p-2 break-words mt-5">
+  This is a very long text that will notnotnntnnotnontontnontonontnontnon fit inside the box
+</div>
+
+
+<h1 class="mt-12 ml-12 font-bold">Text wrap</h1>
+<div class="w-40 border p-2 break-words">
+  ThisIsAReallyLongWordThatWillWrapToFitTheContainer
+</div>
+
+<div class="w-40 border p-2 break-all">
+  ThisIsAReallyLongWordThatWillBreakAnywhereToFitTheBox
+</div>
+
+<div class="w-40 border p-2 truncate">
+  This text will be cut off and end with ...
+</div>
+
+
+<h1 class="mt-12 ml-12 font-bold text-2xl">text-indent:</h1>
+<div class="w-64 border p-2 indent-8">
+  Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+  Curabitur vehicula justo vel massa sollicitudin, at suscipit odio luctus.
+</div>
+
+<h1 class="mt-12 ml-12 font-bold text-2xl">Verticle align:</h1>
+
+<div class="h-16 border flex items-center">
+  <span class="align-top border p-1">Top</span>
+  <span class="align-middle border p-1">Middle</span>
+  <span class="align-bottom border p-1">Bottom</span>
+</div>
+<h1 class="mt-12 ml-12 font-bold text-2xl">white space:</h1>
+<div class="w-64 border p-2 whitespace-normal">
+  This is normal text with     extra spaces.
+</div>
+
+<div class="w-64 border p-2 whitespace-nowrap">
+  This text will not wrap to the next line.
+</div>
+
+<div class="w-64 border p-2 whitespace-pre">
+  This text    preserves    spaces
+  and line breaks.
+</div>
+
+<div class="w-64 border p-2 whitespace-pre-line">
+  This text preserves line breaks
+  but wraps normally.
+</div>
+
+<div class="w-64 border p-2 whitespace-pre-wrap">
+  This text preserves spaces and line breaks
+  and also wraps inside the container.
+</div>
+
+    </main>
+    <footer>
+
+    </footer>
+</body>
+</html>
